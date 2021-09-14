@@ -26,7 +26,7 @@ Both of these can be have their resolution increased to 12 bits, 0-4095. using t
 PWM rate can be controlled on the Teensy as well. [See this page](https://www.pjrc.com/teensy/td_pulse.html).  
    
 ### Bit counting    
-Every time you go up a bit you double the value you can hold.  
+Every time you go up a bit you double the value you can hold.   
 1 bit, 2 values, 0-1  
 2 bits, 4 values, 0-3  
 3 bits, 8 values, 0-7  

@@ -1,7 +1,7 @@
 [Adafruit](https://www.adafruit.com/) and [Sparkfun](https://www.sparkfun.com/) are both great stores that have a lot of things you might need.  
 [Mouser](https://www.mouser.com/) and [Digikey](https://www.digikey.com/) are the major worldwide component warehouseses and has kind of everything but it can be hard to find.  
   
-𝕋𝕙𝕖 𝔹𝕒𝕕 𝕊𝕚𝕥𝕖 might have this stuff too but I try to avoid it as best I can, especially when adafruit has done so much for the Arduino community.  
+𝕋𝕙𝕖 𝔹𝕒𝕕 𝕊𝕚𝕥𝕖 might have this stuff too but I try to avoid it as best I can, especially when adafruit has done so much for the Arduino community. Plus I've gotten some complete garbage off there.  
   
 ***
 Soldering your device together and putting it in an enclosure is a great way to keep it operating consistently.   

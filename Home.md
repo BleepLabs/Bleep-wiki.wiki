@@ -1,9 +1,5 @@
-This repo is used to hold all the various information I have used while teaching ACC, Dadageek, and other classes.   
-
-### Basic code:  
+This repo will be used to hold various information I have used while teaching ACC, Dadageek, and other classes.   
+See all of the pages on the right ➡
   
-
-### Audio:   
-
-
-Electronics:   
+More guides:  
+[Simplest DIY MIDI controller](https://github.com/BleepLabs/Basic-MIDI-controller)

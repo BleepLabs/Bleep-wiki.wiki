@@ -1,4 +1,4 @@
-# [The Teensy audio library design tool](https://www.pjrc.com/teensy/gui/)    
+## [The Teensy audio library design tool](https://www.pjrc.com/teensy/gui/)    
 [<img src="https://raw.githubusercontent.com/BleepLabs/Arduino-Light-And-Sound/master/extras/audio%20tool.jpg" width="1000">](https://www.pjrc.com/teensy/gui/)   
  
 This tool simplifies a lot of the work involved in setting up the framework for an audio project.  
@@ -14,11 +14,11 @@ You can also import code. Either delete everything in the middle or open up an i
  ![](https://raw.githubusercontent.com/BleepLabs/Arduino-Light-And-Sound/master/extras/auio-tool-code.jpg)
   
 
-# DAC vs audio shield   
+## DAC vs audio shield   
 The teensy 3.2 has a built in 12 bit DAC which can output audio are a pretty decent fidelity. You can also put out audio over PWM but bit doesn't sound too great.  
 The [Teensy Audio adapter](https://www.pjrc.com/store/teensy3_audio.html) can do stereo i/o at 44.1k up to 96kHzbut takes up a lot of pins.  
    
-## Using the DAC on a breadboard.    
+### Using the DAC on a breadboard.    
    
 ![](https://raw.githubusercontent.com/BleepLabs/Bleep-wiki/main/images/audio_ADC_schematic.jpg)   
 ![](https://raw.githubusercontent.com/BleepLabs/Bleep-wiki/main/images/audio_dac_breadboard.jpg)   
@@ -27,9 +27,11 @@ Any potentiometer from 1k - 10k can be used but I like [this trimmer](https://ww
 [This](https://www.mouser.com/ProductDetail/CUI-Devices/SJ1-3554NG?qs=WyjlAZoYn50FPSMJgVuxug%3D%3D) 1/8" jack plugs into a breadboard nicely.    
 All the Teensy 3.2s I've sent out with kits have A14, the one DAC pin, broken out to the side. If you have a regular 3.2 you'll need to solder a wire to that pin. See the [pinout diagram](https://raw.githubusercontent.com/BleepLabs/Bleep-wiki/main/images/teensy_32_pins.png).   
   
-No in the audio library just use [dac](https://www.pjrc.com/teensy/gui/?info=AudioOutputAnalog) as your output.   
-   
-## Audio adapter  
+Now in the audio library just use [dac](https://www.pjrc.com/teensy/gui/?info=AudioOutputAnalog) as your output.     
+Example code  
+     
+### Audio adapter  
 The audio adapter connects to the top of any teensy to provide high quality audio.  My Bleep Base deices have it built in.   
-To use it with the library you'll need to use i2  
+To use it with the library you'll need to use the [i2s input](https://www.pjrc.com/teensy/gui/?info=AudioInputI2S), [i2s output](https://www.pjrc.com/teensy/gui/?info=AudioOutputI2S), and [sgtl5000 control](https://www.pjrc.com/teensy/gui/?info=AudioControlSGTL5000) objects.   
+Example code   
  

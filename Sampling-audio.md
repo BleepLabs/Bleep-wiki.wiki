@@ -1,15 +1,9 @@
-### Memory types  
-The Teensy 4 has two main types of memory flash, aka program space, and RAM.  
-There is about 8MB of flash and 524 kB of RAM.  
-**Program space** cannot be changed by the code, it is written once when uploading then stays. It is non-volatile meaning that it stays there when the Teensy is unpowered.  
-**RAM** is where all the variables are held. It is volatile.  
-There's also 4284 bytes of **[EEPROM](https://www.pjrc.com/teensy/td_libs_EEPROM.html)**, a special type of memory in the Teensy that persists after the power is turned off. You can only write to it 100k times or so. This seems like a lot but it's easy to do things very quickly.
-  
-Lets say we want to sample some audio. Audio is sampled at 44.1kHz by default. Each sample needs 2 bytes. Stereo would then need 4 bytes, 44100 times a second.  If we were to use RAM we could store 1024/44.1/2 = almost 6 seconds of mono audio.  
+### Sampling to RAM
+Lets say we want to sample some audio to the 524kB of RAM in the Teensy 4.1. Audio is sampled at 44.1kHz by default. Each sample needs 2 bytes. Stereo would then need 4 bytes, 44100 times a second.  If we were to use RAM we could store 524/44.1/2 = almost 6 seconds of mono audio.  
 A lot of the RAM is being used to do all the things you've programmed the Teensy to do, though, so it might only be half of that, and less if you're using a delay or reverb which take a lot. Also, any recording would go away once the power was turned off as it's volatile memory, but it's still a great and fast way to sample. 
-  
+   
 See [this example](https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_7/Samplers_-_v2) on how to sample to flash and RAM.  
-  
+    
 ### WAV2sketch    
 If we want to store more than RAM can hold and we don't need to change the samples while the device is running, we can store them in the humungous program space.  
     

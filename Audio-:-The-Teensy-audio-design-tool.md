@@ -1,4 +1,4 @@
-[The Teensy audio library design tool](https://www.pjrc.com/teensy/gui/)   
+### [The Teensy audio library design tool](https://www.pjrc.com/teensy/gui/)    
 [<img src="https://raw.githubusercontent.com/BleepLabs/Arduino-Light-And-Sound/master/extras/audio%20tool.jpg" width="1000">](https://www.pjrc.com/teensy/gui/)   
  
 This tool simplifies a lot of the work involved in setting up the framework for an audio project.  

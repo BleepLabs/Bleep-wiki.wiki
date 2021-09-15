@@ -1,10 +1,12 @@
-### Memory   
-The Teensy 3.2 has 256k bytes of flash memory aka program space and 64k bytes of RAM.  
-The flash holds the program you write and can't be changed after you upload it.   
-RAM holds the variable you define as well as all the others used by functions behind the scenes to get the work done.   
-Flash persists after you turn off the power. It's described as "non-volatile". RAM does not, it's volatile.   
-There's also about 2k bytes of EEPROM, a special type of memory that persists after the power is turned off.   
+### Memory types  
+The Teensies two main types of memory, flash and RAM.  
+The Teensy 3.2 has 256k bytes of flash memory aka program space and 64k bytes of RAM.    
+On the 4.1 there is about 8MB of flash and 524 kB of RAM.  
   
+**Program space** cannot be changed by the code, it is written once when uploading then stays. It is non-volatile meaning that it stays there when the Teensy is unpowered.    
+**RAM** is where all the variables are held. It is volatile.    
+There's also **[EEPROM](https://www.pjrc.com/teensy/td_libs_EEPROM.html)**, a special type of memory in the Teensy that persists after the power is turned off. You can only write to it 100k times or so. This seems like a lot but it's easy to do things very quickly and will burn out when used [incorrectly](https://hackaday.com/2021/02/11/tesla-recalls-cars-with-emmc-failures-calls-part-a-wear-item/). There is 2048 bytes 3.2 and 4284 bytes on the 4.1 so it's just for storing a few setting usually. 
+     
 ### Variable Types  
 In Arduino an integer, `int`, is usually a 16 bit number that can hold values from -32,768 to 32,767.  
 On the Teensy, though it's 32 bits. -2,147,483,648 to 2,147,483,647.  

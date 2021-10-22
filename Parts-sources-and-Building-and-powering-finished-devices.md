@@ -4,7 +4,7 @@
 𝕋𝕙𝕖 𝔹𝕒𝕕 𝕊𝕚𝕥𝕖 might have this stuff too but I try to avoid it as best I can, especially when adafruit has done so much for the Arduino community. Plus I've gotten some complete garbage off there.  
   
 ***
-[Info on designing circuit boards] (https://hackaday.com/2016/09/21/creating-a-pcb-in-everything-introduction/)   
+[Info on designing circuit boards](https://hackaday.com/2016/09/21/creating-a-pcb-in-everything-introduction/)   
 ***  
   
 Soldering your device together and putting it in an enclosure is a great way to keep it operating consistently.   

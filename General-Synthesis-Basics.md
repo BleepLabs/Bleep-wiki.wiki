@@ -1,4 +1,5 @@
 We’ll be using this [Moog styled browser based synth](https://webaudiodemos.appspot.com/midi-synth/index.html) to explain some of the basics.  
+If that one doesn't work you can try this [Juno-106](http://juno-106.js.org/).  
 You can use your computer keyboard to play the on screen piano keys but it will also receive MIDI information.  
 (It only runs in chrome and is a little touchy unfortunately. The best way to get it to run seems to be opening a new incognito window and paste the link there. You do not need to install it, that wasn’t working for me at all.)  
 

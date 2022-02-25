@@ -1,11 +1,7 @@
 We’ll be using this [Moog styled browser based synth](http://tanguysynth.com/) to explain some of the basics.  _updated Feb '22 as the old one wasn't working_. You can also try this [Juno-106](http://juno-106.js.org/).  
-You can use your computer keyboard to play the on screen piano keys but it will also receive MIDI information.  
-(It only runs in chrome and is a little touchy unfortunately. The best way to get it to run seems to be opening a new incognito window and paste the link there. You do not need to install it, that wasn’t working for me at all.)  
-
-![](https://github.com/BleepLabs/Dadageek-August20/blob/master/images/browser-synth-panel.png?raw=true)  
+You can use your computer keyboard to play the on screen piano keys but it will also receive MIDI information.    
   
-  
-Here’s what’s going on inside of it:  
+Here’s what’s going on inside of it and pretty much every other "subtractive" synth:  
   ![](https://raw.githubusercontent.com/BleepLabs/Dadageek-August20/master/images/browser-synth-module-layout.png)
 
 This is basically the same configuration you'll see in every keyboard based synthesizer.  

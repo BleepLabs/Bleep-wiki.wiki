@@ -10,7 +10,8 @@ Both of these are from the earlier days of Arduino but are still very relevant.
 
     
 ## Audio DIY and general electronics  
-Forrest Mims [Engineer’s Notebook](https://www.alibris.com/Forrest-Mims-Engineers-Notebook-Forrest-Mims/book/29807186?matches=14) – Mims’s books are the doorway into DIY electronics for a lot of people since the 70s. He invented the [stepped tone generator](http://www.jameco.com/Jameco/PressRoom/punk.html), aka the atari punk console, one of the most popular noise kits    
+Forrest Mims [Engineer’s Notebook](https://www.alibris.com/Forrest-Mims-Engineers-Notebook-Forrest-Mims/book/29807186?matches=14) – Mims’s books are the doorway into DIY electronics for a lot of people since the 70s. He invented the [stepped tone generator](http://www.jameco.com/Jameco/PressRoom/punk.html), aka the atari punk console, one of the most popular noise kits     
+  
 [The Art of Electonics](https://archive.org/details/the-art-of-electronics-3rd-ed-2015_202008) (Full book) This is the electronics text book of the past 40 years. It's dense but has it all.     
   
 [Circuit Simulator](https://lushprojects.com/circuitjs/circuitjs.html?ctz=CQAgjCAMB0l5YCsA2ATIq0CcAWAHAOwEDMiexypeiqyIBGjkAUAIYjp3EUimq888IDJHDx44aMjAEsxHKQqRU8ypOmy0OLDqwMCyIWHEt2OfLxrDzl-kJFiTHaHjA5KWGsUjycCfsTQ3NyIkGioPlioePzG4swA7rYCXHg4KVCJvGkZ5kLcdCxJebyGICV+okXW6Xw15XCZAE7lFpX17aJx8MwtFY0VyOldJswA5q1C7ukVeFW9HCjJnOVgheU6cOOLdDhrO+XE-NUrR6IrqATHWacRHKi1dywtqA+8d26PVY49SZ-vXRsBUyfyBPH+dWe4CBVgeokhGywWyScOWS0hNzeZ3uMwsUNeuKEBI2620SJYE2JNCJb0QNhYADMOFdhGB+FS2VBJCJYKgbizEJy6elBdcksLWfwJZ1mABjA6XAKwlldACmAFohOqwNAwFhkARIILkLgzohEFk6orksDqiUKFMLN5hgt7ZBCQcRvEAEqTA7aOgrb5+YRcqrQC2+iHgzm28piDi8MMR5gAeWytR4xByxPmqDAEAldWQkHyVi6IDmjTAzAA9hwsCAhly-Fh7JhxHpkCh0Fz2Y3iCBZbWAHYAFyatYANnXeBAhKJW0Zw52DD2MBAa-XvJWW5A26GYKvu2gMLFmEA) by Paul Falstad. I use this fantastic web tool to simulate simple analog things all the time.  

@@ -7,6 +7,7 @@
 [The Arduino Projects book](https://education.sciencenorth.ca/wp-content/uploads/2018/11/7.-Arduino_projects_book.pdf) (Full PDF)  
 [Arduino cookbook](https://raaf.org/pdfs/Oreilly.Arduino.Cookbook.2nd.Edition.Dec.2011.pdf) (Full pdf)     
 Both of these are from the earlier days of Arduino but are still very relevant.   
+[The Art of Electonics](https://archive.org/details/the-art-of-electronics-3rd-ed-2015_202008) (Full book) This is the electronics text book of the past 40 years. It's dense but has it all.   
     
 ## Audio DIY and general electronics  
 Forrest Mims [Engineer’s Notebook](https://www.alibris.com/Forrest-Mims-Engineers-Notebook-Forrest-Mims/book/29807186?matches=14) – Mims’s books are the doorway into DIY electronics for a lot of people since the 70s. He invented the [stepped tone generator](http://www.jameco.com/Jameco/PressRoom/punk.html), aka the atari punk console, one of the most popular noise kits    

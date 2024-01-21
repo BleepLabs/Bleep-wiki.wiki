@@ -42,7 +42,9 @@ All of the code and schematics for my devices are here in my github of course
 ## General synthesis
    
 Ableton has a great interactive site called [learning synths](https://learningsynths.ableton.com/)  
-I think a great way to really learn synthesis to play with modulars. [Automatonism](https://www.automatonism.com/) is free and has some good guides. [VCV rack](https://vcvrack.com/) has thousands of user submitted modules based on real world eurorack  
+I think a great way to really learn synthesis to play with modular.    
+[VCV rack](https://vcvrack.com/) has thousands of user submitted modules based on real world eurorack.     
+[Automatonism](https://www.automatonism.com/) is free and has some good guides.      
   
 ## Oscilloscopes
 [Cheap oscilloscope](https://www.seeedstudio.com/DSO-Nano-v3.html) you can do so much with this little dude.   

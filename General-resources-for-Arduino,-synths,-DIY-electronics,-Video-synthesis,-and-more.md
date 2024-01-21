@@ -32,7 +32,8 @@ Hackaday’s [“Logic Noise”](https://hackaday.com/tag/logic-noise/) series.
 [Little-scale](http://little-scale.blogspot.com/)   
 [The Lunetta ebook](https://docs.google.com/document/d/1V9qerry_PsXTZqt_UDx7C-wcuMe_6_gyy6M_MyAgQoA/edit) – Lunetta is a collection of CMOS circuits that work together / a kind of DIY synth manifesto.    
 [This “Circuit snippets” page](http://www.jiggawoo.eclipse.co.uk/guitarhq/Circuitsnippets/snippets.html) launched so many boutique pedals makers  
-[DC couple interface info](https://noisegate.com.au/dc-coupled-audio-interfaces-the-essential-component-to-enable-your-computer-to-send-receive-control-voltages/)  
+[DC couple interface info](https://noisegate.com.au/dc-coupled-audio-interfaces-the-essential-component-to-enable-your-computer-to-send-receive-control-voltages/)    
+   
 [DON'T](https://www.reddit.com/r/diypedals/comments/cke00l/why_does_everyone_hate_synthrotek/?rdt=56202) buy from synthrotek btw.
   
 All of the code and schematics for my devices are here in my github of course

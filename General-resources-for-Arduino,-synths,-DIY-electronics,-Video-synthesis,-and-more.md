@@ -53,11 +53,11 @@ Scopes for mac:  [Friture](http://friture.org/features.html)  [ispectrum](https:
 ## Video synthesis
    
 ### Hardware  
-The [Vidiot](https://lzxindustries.net/products/vidiot) a wonderful semi-modular video synth. Not currently in production but should be coming back in 2019. LXV is their premier video synth company but their other gear is pretty advanced and a small setup is very expensive.  
 [3TrinsRGB+1c](http://gieskes.nl/instruments/?file=3TrinsRGB1) another great video synthesizer that has audio/cv inputs.  Currently available built or as a very time consuming kit. Gieses makes some of the most incredible and absurd AV devices out there.   
 [Glitchart.com](https://glitchart.com/) makes some interesting circuit bender styles video distortion devices.  
 The [CHA/V](https://jonasbers.com/chav/) is a very simple but fun DIY video synth.  
-[R\_e\_c\_u\_r](https://github.com/langolierz/r_e_c_u_r) Still in development but is a raspberry pi based video sampler device intended for live performance. Haven't used it yet but looks very promising.
+[R\_e\_c\_u\_r](https://github.com/langolierz/r_e_c_u_r) Still in development but is a raspberry pi based video sampler device intended for live performance. Haven't used it yet but looks very promising.    
+   
 Vintage mixers like those from [videonics](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313.TR1.TRC0.A0.H0.Xvideonics+video+mixer.TRS0&_nkw=videonics+video+mixer&_sacat=0) or panasonic are still available for reasonable prices on ebay. Most projectors still have composite inputs but a vga upscaler like [this](https://www.extron.com/company/article.aspx?id=in1502fp) can be used. Couple this with an old camcorder or digital camera with composite output and you can do some simple color keying and video feedback.  
 Avoid all video converters that look like [this](https://www.amazon.com/GANA-Composite-Converter-Adapter-Supporting/dp/B0769GMV9Y/ref=asc_df_B0769GMV9Y/?tag=hyprod-20&linkCode=df0&hvadid=228696667650&hvpos=1o1&hvnetw=g&hvrand=7708990551037916494&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9028315&hvtargid=pla-378409421242&psc=1) or are new and too cheap to believe. They will output garbage.   
      
@@ -67,9 +67,9 @@ So then how do you get analog video into a computer? Unfortunately the only good
 This is mostly for mac as that’s the way it is despite their lack of real video hardware   
 [Lumen](https://lumen-app.com/) Video Synthesizer - Roughly based on the 3trins this powerful piece of software can be MIDI controlled and can use [syphon](http://syphon.v002.info/) for video i/o. $130   
 [GLMxer](https://sourceforge.net/projects/glmixer/) is a free VJ focused mixer. I haven’t used it but people say it gets the job done. It does have [shadertoy](https://www.shadertoy.com/) support which opens up a lot of possibilities.    
-[VDMX](https://vidvox.net/) - Very powerful mixer $350 isn’t cheap but it works well and there aren't any other low priced options with its feature set unfortunately   
+[VDMX](https://vidvox.net/) - Very powerful mixer $350 isn’t cheap but it works well and there aren't any other low priced options with its feature set unfortunately    
 [HYDRA](https://hydra.ojack.xyz/?sketch_id=example_3) - Browser based "live coding networked visuals". Pretty rad and free
-[Signal Culture](http://signalculture.org/) has some good resources for all things video art  
+[Signal Culture](http://signalculture.org/) has some good resources for all things video art   
     
 MAX is an incredibly powerful visual programming language that can be used to make custom video and audio [Here’s](http://www.sharesynth.com/create-a-video-synthesizer-with-vsynth-max-msp/) one of many guides for making a video synth with it.   
 

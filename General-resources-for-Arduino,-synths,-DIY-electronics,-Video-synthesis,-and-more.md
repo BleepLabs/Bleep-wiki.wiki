@@ -65,11 +65,11 @@ So then how do you get analog video into a computer? Unfortunately the only good
   
 ### Software   
 This is mostly for mac as that’s the way it is despite their lack of real video hardware   
-[Lumen](https://lumen-app.com/) Video Synthesizer - Roughly based on the 3trins this powerful piece of software can be MIDI controlled and can use [syphon](http://syphon.v002.info/) for video i/o. $130   
+[Lumen](https://lumen-app.com/) Video Synthesizer - Roughly based on the 3trins this powerful piece of software can be MIDI controlled and can use 
+[Signal Culture](http://signalculture.org/) Great software and resources for all things video art   
 [GLMxer](https://sourceforge.net/projects/glmixer/) is a free VJ focused mixer. I haven’t used it but people say it gets the job done. It does have [shadertoy](https://www.shadertoy.com/) support which opens up a lot of possibilities.    
 [VDMX](https://vidvox.net/) - Very powerful mixer $350 isn’t cheap but it works well and there aren't any other low priced options with its feature set unfortunately    
 [HYDRA](https://hydra.ojack.xyz/?sketch_id=example_3) - Browser based "live coding networked visuals". Pretty rad and free
-[Signal Culture](http://signalculture.org/) has some good resources for all things video art   
     
 MAX is an incredibly powerful visual programming language that can be used to make custom video and audio [Here’s](http://www.sharesynth.com/create-a-video-synthesizer-with-vsynth-max-msp/) one of many guides for making a video synth with it.   
 

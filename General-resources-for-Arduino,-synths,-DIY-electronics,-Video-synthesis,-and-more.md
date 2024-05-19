@@ -4,7 +4,7 @@
 
 ## Arduino  
   
-[The Arduino Projects book](https://education.sciencenorth.ca/wp-content/uploads/2018/11/7.-Arduino_projects_book.pdf) (Full PDF)  
+[The Arduino Projects book](https://www.ericasynths.lv/shop/standalone-instruments-1/bullfrog/) (Full PDF)  
 [Arduino cookbook](https://raaf.org/pdfs/Oreilly.Arduino.Cookbook.2nd.Edition.Dec.2011.pdf) (Full pdf)     
 Both of these are from the earlier days of Arduino but are still very relevant.   
 

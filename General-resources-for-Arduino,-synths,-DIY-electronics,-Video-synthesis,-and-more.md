@@ -4,7 +4,7 @@
 
 ## Arduino  
   
-[The Arduino Projects book](https://www.uio.no/studier/emner/matnat/ifi/IN1060/v21/arduino/arduino-projects-book.pdf) (Full PDF)  
+[The Arduino Projects book](https://www.deanza.edu/engineering/documents/arduino_projects_book.pdf) (Full PDF)  
 [Arduino cookbook](https://raaf.org/pdfs/Oreilly.Arduino.Cookbook.2nd.Edition.Dec.2011.pdf) (Full pdf)     
 Both of these are from the earlier days of Arduino but are still very relevant.   
 

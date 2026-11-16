@@ -10,6 +10,9 @@ Both of these are from the earlier days of Arduino but are still very relevant.
 
     
 ## Audio DIY and general electronics  
+
+[All About Circuits Textbook for Electrical Engineering and Electronics](https://www.allaboutcircuits.com/textbook/) It's all here. 
+
 Forrest Mims [Engineer’s Notebook](https://www.zpag.net/Electroniques/Kit/The%20Forrest%20Mims%20Engineers%20Notebook.pdf) (Full pdf) – Mims’s books are the doorway into DIY electronics for a lot of people since the 70s. He invented the [stepped tone generator](http://www.jameco.com/Jameco/PressRoom/punk.html), aka the atari punk console, one of the most popular noise kits     
   
 [The Art of Electonics](https://archive.org/details/the-art-of-electronics-3rd-ed-2015_202008) (Full book) This is the electronics text book of the past 40 years. It's dense but has it all.     
